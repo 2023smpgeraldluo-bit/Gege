@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bab 2</title>
+
+  <style>
+    body{
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      max-width:900px;
+      margin:30px auto;
+      padding:0 16px;
+      color:#111;
+    }
+
+    /* NAVBAR MERAH */
+    .top-nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 25px;
+      justify-content: center;
+    }
+    .red-btn {
+      background: #d62828;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 2px solid #a4161a;
+      transition: 0.2s;
+    }
+    .red-btn:hover {
+      background: #b71c1c;
+    }
+
+    header{text-align:center;margin-bottom:20px}
+    .card{border:1px solid #e6e6e6;border-radius:12px;padding:16px;margin-bottom:18px;box-shadow:0 6px 18px rgba(17,17,17,0.03)}
+    .card img{display:block;max-width:220px;height:auto;margin:0 auto 12px}
+    .title{font-weight:700;font-size:18px;color:#0b63a8;margin-bottom:6px;text-align:center}
+    .subtitle{font-size:13px;color:#555;text-align:center;margin-bottom:12px}
+    ul{margin:8px 0 0 20px}
+
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    @media(min-width:800px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card2{border:1px solid #e6e6e6;border-radius:10px;padding:12px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+    .thumb{width:100%;height:150px;object-fit:contain;background:#f8f8f8;border-radius:6px}
+    .meta{font-size:0.9rem;color:#444;margin-top:8px}
+    .more{display:none;margin-top:8px;font-size:0.9rem;color:#222}
+    .btn{display:inline-block;margin-top:10px;padding:6px 10px;border-radius:8px;border:1px solid #ccc;cursor:pointer;background:#fafafa}
+  </style>
+</head>
+<body>
+
+<!-- 🔴 NAVBAR KOTAK MERAH -->
+<div class="top-nav">
+  <a href="Bab1.html" class="red-btn">Bab 1</a>
+  <a href="Bab3.html" class="red-btn">Bab 3</a>
+</div>
+
+<header>
+  <h1>Komponen Elektronika: Gambar dan Penjelasan</h1>
+</header>
+
+<!-- KARTU 1 -->
+<section class="card">
+  <img src="49d97a79-f4d1-4d76-9034-58b9e0ecf68d.png" alt="Baterai 9V"/>
+  <div class="title">Baterai 9V (Kotak)</div>
+  <div class="subtitle">Sumber daya portabel untuk rangkaian kecil</div>
+  <p>Baterai 9V sering dipakai untuk memberi tenaga pada rangkaian portable seperti multimeter, beberapa jenis sensor, dan proyek elektronik kecil.</p>
+
+  <strong>Keterangan singkat:</strong>
+  <ul>
+    <li><strong>Tegangan nominal:</strong> 9 volt.</li>
+    <li><strong>Arus:</strong> kecil, cocok beban ringan.</li>
+    <li><strong>Penggunaan:</strong> mainan, prototipe, alat ukur.</li>
+    <li><strong>Perhatian:</strong> jangan terbalik/hubung singkat.</li>
+  </ul>
+</section>
+
+<!-- KARTU 2 -->
+<section class="card">
+  <img src="7e82924c-40a6-4ee3-b532-7c2fc6f130d4.png" alt="Male to Male Jumper Wires"/>
+  <div class="title">Jumper Wires Male-to-Male</div>
+  <div class="subtitle">Kabel penghubung cepat untuk breadboard</div>
+  <p>Kabel jumper male-to-male digunakan untuk menghubungkan pin antar komponen pada breadboard, modul sensor, dan Arduino.</p>
+
+  <strong>Keterangan singkat:</strong>
+  <ul>
+    <li><strong>Jenis:</strong> male-to-male.</li>
+    <li><strong>Panjang:</strong> 10–30 cm.</li>
+    <li><strong>Warna:</strong> untuk identifikasi sinyal.</li>
+    <li><strong>Penggunaan:</strong> prototyping cepat.</li>
+  </ul>
+</section>
+
+<!-- KARTU 3 -->
+<section class="card">
+  <img src="273ee063-81b0-4666-a87d-b019129bbbe0.png" alt="Resistor axial"/>
+  <div class="title">Resistor</div>
+  <div class="subtitle">Komponen pasif pembatas arus</div>
+  <p>Resistor dipakai untuk membatasi arus, membagi tegangan, dan sebagai bagian rangkaian RC.</p>
+
+  <strong>Keterangan singkat:</strong>
+  <ul>
+    <li><strong>Satuan:</strong> Ohm (Ω).</li>
+    <li><strong>Penandaan:</strong> kode warna.</li>
+    <li><strong>Kegunaan:</strong> pembatas arus LED, divider tegangan.</li>
+    <li><strong>Daya:</strong> 1/4W atau 1/2W.</li>
+  </ul>
+</section>
+
+<!-- GRID KOMPONEN -->
+<div class="grid">
+  <!-- Kartu LM358 -->
+  <div class="card2">
+    <img class="thumb" src="95c1d044-5941-4364-be32-f7156a6ffcf7.png" alt="IC LM358" />
+    <div class="meta"><strong>LM358</strong><br/>Dual Operational Amplifier</div>
+    <button class="btn" data-target="m1">Selengkapnya</button>
+    <div id="m1" class="more">
+      <ul>
+        <li>Dua op-amp dalam satu IC.</li>
+        <li>Dipakai untuk penguat sinyal, komparator, filter.</li>
+        <li>Pin penting: Vcc, GND, input +/-, output.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Kartu Potensiometer -->
+  <div class="card2">
+    <img class="thumb" src="436d2e08-6ce4-4ed9-b56f-d557adb07ac7.png" alt="Potensiometer" />
+    <div class="meta"><strong>Potensiometer</strong><br/>Resistor variabel</div>
+    <button class="btn" data-target="m2">Selengkapnya</button>
+    <div id="m2" class="more">
+      <ul>
+        <li>Tiga pin: dua ujung resistif + wiper.</li>
+        <li>Untuk volume, level sinyal, input analog.</li>
+        <li>Output diambil dari pin wiper.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Kartu Buzzer -->
+  <div class="card2">
+    <img class="thumb" src="5a770282-a775-4440-bf24-bf2f4a29193a.png" alt="Piezo Buzzer" />
+    <div class="meta"><strong>Piezo Buzzer</strong><br/>Penghasil bunyi</div>
+    <button class="btn" data-target="m3">Selengkapnya</button>
+    <div id="m3" class="more">
+      <ul>
+        <li>Aktif: tinggal diberi tegangan.</li>
+        <li>Pasif: butuh PWM untuk nada.</li>
+        <li>Perhatikan polaritas & tegangan.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+document.querySelectorAll('.btn').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const target=document.getElementById(b.dataset.target);
+    if(!target) return;
+    target.style.display = target.style.display === 'block' ? 'none' : 'block';
+  })
+})
+</script>
+
+</body>
+</html>

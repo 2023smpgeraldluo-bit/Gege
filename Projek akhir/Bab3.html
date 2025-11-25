@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel & Desain</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            background: rgb(196, 194, 194);
+            font-family: Arial, sans-serif;
+            position: relative;
+        }
+
+        /* Kotak merah untuk menu */
+        .menu-container {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 10px 18px;
+            background: rgb(255, 0, 0);
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid black;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: rgb(200, 0, 0);
+        }
+
+        /* Corak merah abstrak */
+        .pattern {
+            position: fixed;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 0, 0, 0.15);
+            border-radius: 50%;
+            filter: blur(20px);
+            z-index: -1;
+        }
+        .p1 { top: -40px; left: -40px; }
+        .p2 { bottom: -40px; right: -40px; }
+        .p3 { top: 50%; left: -60px; transform: translateY(-50%); }
+
+        /* Tabel */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            background: #ffffff;
+            border: 2px solid rgb(0, 0, 0);
+        }
+
+        th, td {
+            border: 1px solid rgb(0, 0, 0);
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Kotak tombol merah -->
+    <div class="menu-container">
+        <a href="Biodataku.html" class="btn">Biodata</a>
+        <a href="Sekolahku.html" class="btn">Sekolah</a>
+        <a href="Bab 2.html" class="btn">Bab 2</a>
+    </div>
+
+    <!-- Corak-corak merah -->
+    <div class="pattern p1"></div>
+    <div class="pattern p2"></div>
+    <div class="pattern p3"></div>
+
+    <h2 style="color:rgb(255, 255, 255);">Contoh Tabel</h2>
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Harga</th>
+        </tr>
+        <tr><td>1</td><td>Potensiometer</td><td>5.000</td></tr>
+        <tr><td>2</td><td>Kabel Jumper</td><td>13.000</td></tr>
+        <tr><td>3</td><td>Battrey</td><td>7.500</td></tr>
+        <tr><td>4</td><td>LM358</td><td>15.000</td></tr>
+        <tr><td>5</td><td>Resistor</td><td>9.000</td></tr>
+        <tr><td>7</td><td>Breadboard</td><td>6.000</td></tr>
+        <tr><td>8</td><td>Korek Api</td><td>10.000</td></tr>
+        <tr><td>9</td><td>Total →</td><td>75.500</td></tr>
+    </table>
+
+    <img src="Screenshot 2025-11-24 220838.png" width="800" height="700" style="margin-top: 40px;">
+
+</body>
+</html>
